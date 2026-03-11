@@ -1,0 +1,15 @@
+# IDE settings and folder configurations
+.idea/
+.vscode/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+
+# Datasets (To prevent uploading large files to GitHub accidentally)
+*.csv
